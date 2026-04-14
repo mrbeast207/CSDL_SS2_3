@@ -1,0 +1,8 @@
+create database BD;
+USE BD;
+CREATE TABLE CUSTOMERS (
+CustomerID INT PRIMARY KEY,
+FullName VARCHAR(80) NOT NULL,
+Email VARCHAR(100) NOT NULL,
+Age INT CHECK ( Age >0 )
+);
